@@ -1,5 +1,3 @@
-# 📅 AquaStream Roadmap
-
 <table>
     <tr>
         <th></th>
