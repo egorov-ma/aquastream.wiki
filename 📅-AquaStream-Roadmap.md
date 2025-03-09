@@ -14,7 +14,7 @@
         <td></td>
         <td></td>
         <td style="background-color:#ADD8E6;">CI/CD Setup</td>
-        <td style="background-color:#ADD8E6;">Docker Containers</td>
+        <td style="background-color:#FFD700;">Docker Containers</td>
         <td style="background-color:#ADD8E6;">Kubernetes Deployment</td>
         <td></td>
         <td></td>
