@@ -1,3 +1,35 @@
+```mermaid
+gantt
+    title AquaStream Roadmap
+    dateFormat  YYYY-MM-DD
+    axisFormat  %b
+
+    section Infrastructure
+    CI/CD Setup          :done, 2025-03-01, 2025-03-15
+    Docker Containers    :active, 2025-04-01, 2025-04-15
+    Kubernetes Deployment:2025-05-01, 2025-05-20
+
+    section API Gateway
+    Develop API Gateway :2025-04-05, 2025-04-25
+    Integration Tests   :2025-05-10, 2025-05-30
+    Performance Tuning  :2025-06-01, 2025-06-15
+
+    section Authentication
+    OAuth2 & JWT        :2025-04-10, 2025-04-30
+    Security Audits     :2025-05-15, 2025-05-31
+
+    section Microservices
+    Service Development :2025-04-20, 2025-05-20
+    Integration        :2025-05-25, 2025-06-10
+    Testing & Monitoring:2025-06-15, 2025-06-30
+
+    section Monitoring & Testing
+    Grafana & Prometheus:2025-05-15, 2025-06-10
+    Automated Tests     :2025-06-15, 2025-07-01
+    Final QA & Release :2025-07-05, 2025-07-20
+    ```
+
+
 <table>
     <tr>
         <th></th>
