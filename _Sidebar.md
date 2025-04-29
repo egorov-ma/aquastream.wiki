@@ -10,7 +10,7 @@
 ### Микросервисы
 * [Backend Gateway](Backend-Gateway)
 * [Backend User](Backend-User)
-* [Backend Planning](Backend-Planning)
+* [Backend Event](Backend-Event)
 * [Backend Crew](Backend-Crew)
 * [Backend Notification](Backend-Notification)
 * [Frontend](Frontend)
